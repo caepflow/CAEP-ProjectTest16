@@ -1,0 +1,15 @@
+id: be2cc50e-49b0-48e4-b68b-bc8820676e0f
+type: dto
+name: DataTransferObject
+dtoType: entity
+description: Example of a Dto
+fields:
+- name: name
+  type: string
+  description: Field name
+- name: description
+  type: string
+  description: Field description
+- name: code
+  type: integer
+  description: Code of the item
